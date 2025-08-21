@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirida's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+<div class="social-icons">
+    <a href="https://github.com/meekelizade-coder" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="#"><i class="fab fa-linkedin"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</div>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<h1 id="hero-title" class="hero-title"></h1>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="project-card">
+    <img src="..." alt="..." class="project-image">
+    <div class="project-overlay">
+        <h3 class="overlay-name">E-commerce Website</h3>
+        <div class="overlay-buttons">
+            <a href="#" class="overlay-btn">Details</a>
+            <a href="#" class="overlay-btn">View Project</a>
+        </div>
+    </div>
+    </div>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">Mirida</a>
+            <ul class="nav-links">
+                <li><a href="#projects" data-lang="projects">Projelerim</a></li>
+                <li><a href="#about" data-lang="about">Hakkımda</a></li>
+                <li><a href="#contact" data-lang="contact">İletişim</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="tr">TR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="ru">RU</button>
+                <button class="lang-btn" data-lang="az">AZ</button>
+            </div>
+        </nav>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 id="hero-title" class="hero-title">Merhaba, ben Mirida. <br> Bir Web Geliştiricisiyim</h1>
+                <p id="hero-description" class="hero-description">Modern ve duyarlı web siteleri oluşturma konusunda tutkuluyum. Hadi birlikte bir şeyler yaratalım!</p>
+                <a id="hero-btn" href="#projects" class="btn-shop">Projelerimi İncele</a>
+            </div>
+            <div class="hero-image-container">
+                <img src="1.jpeg" alt="Mirida'nın Profil Fotoğrafı" class="hero-image">
+            </div>
+        </section>
+    </header>
+
+    <main class="main-content">
+        <section id="projects" class="section-projects">
+            <h2 id="projects-title" class="section-title">Son Projelerim</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/300x300.png?text=Proje+1" alt="Proje 1 Resmi" class="project-image">
+                    <h3 id="project1-name" class="project-name">E-ticaret Sitesi</h3>
+                    <p id="project1-details" class="project-details">Web Geliştirme</p>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/300x300.png?text=Proje+2" alt="Proje 2 Resmi" class="project-image">
+                    <h3 id="project2-name" class="project-name">Şirket Web Sitesi</h3>
+                    <p id="project2-details" class="project-details">UI/UX Tasarım</p>
+                </div>
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/300x300.png?text=Proje+3" alt="Proje 3 Resmi" class="project-image">
+                    <h3 id="project3-name" class="project-name">Blog Platformu</h3>
+                    <p id="project3-details" class="project-details">Mobil Uygulama</p>
+                </div>
+                 <div class="project-card">
+                    <img src="https://via.placeholder.com/300x300.png?text=Proje+4" alt="Proje 4 Resmi" class="project-image">
+                    <h3 id="project4-name" class="project-name">Kişisel Portfolyo</h3>
+                    <p id="project4-details" class="project-details">Marka Kimliği</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section-about">
+            <h2 id="about-title" class="section-title">Hakkımda</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <p class="stars">★★★★★</p>
+                    <p id="review1-text" class="review-text">"Mirida ile çalışmak harikaydı. Kodları temiz, iletişimi güçlü ve projeyi tam zamanında teslim etti. Kesinlikle tavsiye ederim!"</p>
+                </div>
+                <div class="review-card">
+                    <p class="stars">★★★★★</p>
+                    <p id="review2-text" class="review-text">"Çok profesyonel ve zarif bir tasarım ortaya koydu. Projelerindeki detaylar ve işçilik harika. Birlikte çalışmak bir zevkti."</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="section-contact">
+            <h2 id="contact-title" class="section-title">İletişime Geç</h2>
+            <form class="contact-form">
+                <input id="contact-name" type="text" placeholder="Adınız" required>
+                <input id="contact-email" type="email" placeholder="E-posta Adresiniz" required>
+                <textarea id="contact-message" placeholder="Mesajınız" required></textarea>
+                <button id="contact-btn" type="submit" class="btn-send">Gönder</button>
+            </form>
+        </section>
+
+    </main>
+<section id="about" data-aos="fade-up">
+</section>
+<div class="project-card" data-aos="zoom-in">
+</div>
+    <footer class="footer">
+        <p id="footer-text">&copy; 2025 Mirida. Tüm hakları saklıdır.</p>
+    </footer>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+    <script src="script.js"></script>
+</body>
+</html>
